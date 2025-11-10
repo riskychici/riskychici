@@ -24,3 +24,17 @@ Currently learning more about **Java**, **PostgreSQL**, **OOP**, and **UI/UX des
 💬 Discord: [riskychici](https://discord.com)
 🌐 Portfolio: _coming soon..._  
 📘 LinkedIn: _soon available_
+
+---
+
+## 🧪 Projects
+
+📂 Here are a few of my personal works and experiments:
+
+🎮 **Game Library** – personal project integrating OOP, OOD, and SQL with CRUD operations and a simple Java Swing interface.
+
+📍 Check my GitHub for more!
+
+---
+
+⭐ _"Learn the logic. Build the dream."_
